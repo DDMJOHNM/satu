@@ -264,8 +264,17 @@ h1 {
     filter: saturate(0.28) contrast(1.18) brightness(0.9);
 }
 
+.triptych .caption {
+    font-size: 1.15rem;
+    padding: 2.4rem 0.75rem 0.85rem;
+}
+
 .photo {
     position: relative;
+    display: block;
+}
+
+.photo img {
     display: block;
 }
 
@@ -273,7 +282,27 @@ h1 {
     content: "";
     position: absolute;
     inset: 0;
+    z-index: 1;
     background: rgba(168, 224, 220, 0.46);
+    pointer-events: none;
+}
+
+.photo .caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    padding: 1.8rem 0.5rem 0.55rem;
+    background: linear-gradient(transparent, rgba(6, 8, 10, 0.88));
+    color: var(--paper);
+    font-family: "Instrument Serif", serif;
+    font-size: 0.95rem;
+    font-style: italic;
+    line-height: 1.25;
+    text-align: center;
     pointer-events: none;
 }
 
